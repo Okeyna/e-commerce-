@@ -1,0 +1,57 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "TechGear Hub",
+      "description": "Premium electronics and gadgets for the modern professional",
+      "phone_number": "1-800-TECH-GEAR",
+      "email": "support@techgearhub.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "UltraBoost Wireless Headphones",
+      "description": "Noise-cancelling over-ear headphones with 40hr battery life",
+      "category": "Audio",
+      "price": 199.99,
+      "stock": 45,
+      "image_url": "https://via.placeholder.com/200",
+      "rating": 4.5,
+      "brand": "UltraBoost"
+    },
+    {
+      "id": 2,
+      "name": "ProLens Smart Camera",
+      "description": "4K Ultra HD smart security camera with night vision",
+      "category": "Cameras",
+      "price": 149.99,
+      "stock": 28,
+      "image_url": "https://via.placeholder.com/200",
+      "rating": 4.8,
+      "brand": "ProLens"
+    },
+    {
+      "id": 3,
+      "name": "PowerCharge 20000mAh",
+      "description": "Fast charging power bank with dual USB ports",
+      "category": "Accessories",
+      "price": 49.99,
+      "stock": 120,
+      "image_url": "https://via.placeholder.com/200",
+      "rating": 4.3,
+      "brand": "PowerCharge"
+    },
+    {
+      "id": 4,
+      "name": "FlexFit Smart Watch",
+      "description": "Fitness tracker with heart rate monitoring and GPS",
+      "category": "Wearables",
+      "price": 129.99,
+      "stock": 67,
+      "image_url": "https://via.placeholder.com/200",
+      "rating": 4.6,
+      "brand": "FlexFit"
+    }
+  ]
+}
